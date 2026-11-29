@@ -1,5 +1,4 @@
 pillow
-exifread
 numpy
 opencv-python-headless
 pyzbar
@@ -10,7 +9,5 @@ python-multipart
 pypdfium2
 defusedxml
 pyhanko
-pymongo
-python-dotenv
 pydantic[email]
 rapidfuzz>=3.9,<4

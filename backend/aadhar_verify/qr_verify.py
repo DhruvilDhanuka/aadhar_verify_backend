@@ -7,8 +7,6 @@ import cv2
 import numpy as np
 from pyzbar.pyzbar import decode as zbar_decode
 import defusedxml.ElementTree as ET
-import cv2
-import os
 
 # ── Field order for each known Secure QR version ────────────────────────
 _VERSIONED_FIELDS = [
