@@ -67,7 +67,7 @@ def process_aadhaar_bytes(
                 full_text = ""
 
             if h > w:
-                bitmap = first_page.render(scale=200 / 72, rotation=0, crop=(0, 0, 0, h * 0.50))
+                bitmap = first_page.render(scale=200 / 72, rotation=0, crop=(0, 0, 0, h * 0.58))
             else:
                 bitmap = first_page.render(scale=200 / 72, rotation=0)
             target_image = bitmap.to_numpy()
